@@ -1,0 +1,30 @@
+project:
+  type: website
+  render: [index.qmd, about.md, posts.qmd, "posts/*.md"]
+  resources: [CNAME]
+
+website:
+  title: Hemanta Konwar
+  site-url: https://hemantakonwar.com/
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: about.md
+        text: About
+      - href: posts.qmd
+        text: Posts
+  sidebar:
+    style: floating
+    contents:
+      - index.qmd
+      - about.md
+      - section: Posts
+        href: posts.qmd
+        contents:
+          - "posts/*.md"
+  page-navigation: true
+  page-footer: false
+
+theme: litera-reading
+toc: false

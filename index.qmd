@@ -1,0 +1,23 @@
+---
+title: Hemanta Konwar
+subtitle: Student · Class 12 · Baihata Chariali
+listing:
+  id: recent-posts
+  contents: posts
+  type: grid
+  grid-columns: 2
+  max-items: 5
+  sort: "date desc"
+  fields: [image, title, description, date]
+---
+
+Welcome to my portfolio. I’m a Class 12 student at Ramanujan Academy in Baihata Chariali.
+
+Learn more [about me](about.md).
+
+## Recent posts
+
+::: {#recent-posts}
+:::
+
+[See all posts](posts.qmd).

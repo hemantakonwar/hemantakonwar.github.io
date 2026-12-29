@@ -1,0 +1,10 @@
+---
+title: Posts
+description: Notes, projects, and things I’m learning.
+listing:
+  contents: posts
+  type: grid
+  grid-columns: 2
+  sort: "date desc"
+  feed: true
+---

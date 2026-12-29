@@ -28,6 +28,9 @@ jobs:
           version: latest-known
           python-version: "3.12"
           enable-cache: true
+          cache-dependency-glob: |
+            _smalldocs.yml
+            build.sh
 
       - name: Build site with smalldocs
         run: uv run --python 3.12 --with 'smalldocs==0.5.13' smalldocs render
